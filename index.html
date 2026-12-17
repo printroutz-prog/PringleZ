@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PringleZ · Windows apps</title>
+    <meta
+      name="description"
+      content="Download Ferrum Files, a lightweight Windows file manager with a code editor, and ModShift, a save editor for Euro Truck Simulator 2."
+    />
+    <meta name="theme-color" content="#080911" />
+    <link rel="icon" href="assets/pz.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="assets/space-grotesk.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="site.js"></script>
+  </head>
+  <body id="top">
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="0"
+      height="0"
+      style="position: absolute"
+      aria-hidden="true"
+    >
+      <symbol viewBox="0 0 24 24" id="download">
+        <path
+          d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"
+        />
+      </symbol>
+      <symbol viewBox="0 0 24 24" id="arrow">
+        <path d="M5 12h14m-6-6 6 6-6 6" />
+      </symbol>
+      <symbol viewBox="0 0 24 24" id="away">
+        <path d="M6 18 18 6M7 6h11v11" />
+      </symbol>
+      <symbol viewBox="0 0 24 24" id="win">
+        <path
+          stroke="none"
+          fill="currentColor"
+          d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"
+        />
+      </symbol>
+      <symbol viewBox="0 0 24 24" id="git">
+        <path
+          stroke="none"
+          fill="currentColor"
+          d="M12 1.2a11 11 0 0 0-3.48 21.44c.55.1.75-.24.75-.53v-2.03c-3.07.67-3.71-1.3-3.71-1.3-.5-1.28-1.23-1.62-1.23-1.62-1-.68.08-.67.08-.67 1.11.08 1.7 1.14 1.7 1.14.98 1.68 2.57 1.2 3.2.91.1-.71.38-1.2.7-1.48-2.45-.28-5.02-1.22-5.02-5.46 0-1.2.43-2.2 1.13-2.97-.11-.28-.48-1.41.11-2.94 0 0 .93-.3 3.04 1.13a10.6 10.6 0 0 1 5.53 0c2.1-1.43 3.02-1.13 3.02-1.13.6 1.53.23 2.66.12 2.94.7.77 1.13 1.76 1.13 2.97 0 4.25-2.58 5.18-5.04 5.46.4.35.75 1.03.75 2.08v2.97c0 .3.2.64.76.53A11 11 0 0 0 12 1.2Z"
+        />
+      </symbol>
+    </svg>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a class="brand" href="#top"
+          ><img src="assets/pz.svg" alt="" width="42" height="30" />PringleZ</a
+        >
+        <a href="#apps">Apps</a><a href="#faq">FAQ</a>
+        <a
+          class="github"
+          aria-label="PringleZ on GitHub"
+          href="https://github.com/printroutz-prog/PringleZ"
+          ><svg><use href="#git" /></svg><span>GitHub</span
+          ><svg><use href="#away" /></svg
+        ></a>
+      </nav>
+    </header>
+    <main>
+      <div class="hero">
+        <div class="wrap">
+          <div class="label">
+            <svg><use href="#win" /></svg>Windows apps
+          </div>
+          <h1>Apps by <em>PringleZ</em></h1>
+          <p>
+            A faster way to browse your files and a new way to customise your
+            Euro Truck Simulator 2 saves.
+          </p>
+        </div>
+      </div>
+      <div class="wrap collection" id="apps">
+        <section id="ferrum" aria-labelledby="ft">
+          <a
+            class="scene"
+            aria-label="Download Ferrum Files for Windows"
+            href="https://github.com/printroutz-prog/PringleZ/releases/download/ferrum-v0.3.3/Ferrum-Files-0.3.3.exe"
+            download
+          >
+            <img src="assets/ferrum.png" width="106" height="106" alt="" />
+          </a>
+          <div class="info">
+            <div class="heading">
+              <h2 id="ft">Ferrum Files</h2>
+              <span>v0.3.3</span><small>Pre-release</small>
+            </div>
+            <p>
+              Manage files in two panes, search across drives and edit code
+              without leaving the window.
+            </p>
+            <div class="actions">
+              <a
+                class="primary"
+                href="https://github.com/printroutz-prog/PringleZ/releases/download/ferrum-v0.3.3/Ferrum-Files-0.3.3.exe"
+                download
+                aria-label="Download Ferrum Files, EXE, 2.35 MB"
+                ><svg><use href="#download" /></svg>Download</a
+              >
+              <button data-dialog="files" aria-haspopup="dialog">
+                View details<svg><use href="#arrow" /></svg>
+              </button>
+            </div>
+            <div class="meta">
+              <svg><use href="#win" /></svg>Windows x64<i></i>EXE<i></i>2.35 MB
+            </div>
+          </div>
+        </section>
+        <section id="modshift" aria-labelledby="mt">
+          <a
+            class="scene"
+            aria-label="Download ModShift for Windows"
+            href="https://github.com/printroutz-prog/PringleZ/releases/download/modshift-v0.1.1/ModShift-0.1.1-Windows.zip"
+            download
+          >
+            <img src="assets/modshift.png" width="100" height="100" alt="" />
+          </a>
+          <div class="info">
+            <div class="heading">
+              <h2 id="mt">ModShift</h2>
+              <span>v0.1.1</span>
+            </div>
+            <p>
+              Edit Euro Truck Simulator 2 saves offline. Adjust money, XP and
+              driver skills, then restore backups if needed.
+            </p>
+            <div class="actions">
+              <a
+                class="primary"
+                href="https://github.com/printroutz-prog/PringleZ/releases/download/modshift-v0.1.1/ModShift-0.1.1-Windows.zip"
+                download
+                aria-label="Download ModShift, ZIP, 164 MB"
+                ><svg><use href="#download" /></svg>Download</a
+              >
+              <button data-dialog="shift" aria-haspopup="dialog">
+                View details<svg><use href="#arrow" /></svg>
+              </button>
+            </div>
+            <div class="meta">
+              <svg><use href="#win" /></svg>Windows x64<i></i>ZIP<i></i>164 MB
+            </div>
+          </div>
+        </section>
+      </div>
+      <section class="wrap faq" id="faq">
+        <h2>Frequently asked questions</h2>
+        <div>
+          <details>
+            <summary>How do I run each app?</summary>
+            <p>
+              Open the Ferrum Files EXE directly. It uses Microsoft Edge
+              WebView2. For ModShift, right-click the downloaded ZIP, select
+              <b>Extract All</b> and open <b>ModShift.exe</b> in the extracted
+              folder. Keep its supporting files together.
+            </p>
+          </details>
+          <details>
+            <summary>Will Ferrum replace Windows File Explorer?</summary>
+            <p>
+              Ferrum runs alongside File Explorer. Double-clicking a text file
+              inside Ferrum opens its own editor. Windows file associations stay
+              the same.
+            </p>
+          </details>
+          <details>
+            <summary>How do I protect my ETS2 saves?</summary>
+            <p>
+              Close the game and make a separate copy of your profile before
+              making changes. ModShift keeps backups of edited saves. Keep those
+              files private because they can contain profile information.
+            </p>
+          </details>
+          <details>
+            <summary>How can I verify a download?</summary>
+            <p>
+              Open PowerShell in your Downloads folder. Type
+              <code>Get-FileHash</code> followed by a space and the downloaded
+              filename. Compare the SHA-256 result with the value in the app’s
+              details or its
+              <a href="https://github.com/printroutz-prog/PringleZ/releases"
+                >GitHub release</a
+              >.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="#top"
+        ><img src="assets/pz.svg" width="34" alt="" />PringleZ</a
+      >
+      <a href="https://github.com/printroutz-prog/PringleZ/issues"
+        >Report an issue <svg><use href="#away" /></svg
+      ></a>
+    </footer>
+    <dialog id="files" aria-labelledby="files-title">
+      <form method="dialog"><button aria-label="Close details">×</button></form>
+      <h2 id="files-title">Ferrum Files</h2>
+      <p>v0.3.3 · Pre-release · Windows x64</p>
+      <video
+        controls
+        playsinline
+        preload="none"
+        poster="assets/files.png"
+        src="assets/ferrum.mp4"
+        aria-label="Silent preview of Ferrum emerging from a black hole and collapsing into it"
+      ></video>
+      <ul>
+        <li>Compare two folders side by side and sort them by size.</li>
+        <li>
+          Press Space for a preview or double-click text and code to edit in
+          tabs.
+        </li>
+        <li>Tag files, colour folders and preview bulk renames.</li>
+      </ul>
+      <p>Run the EXE directly. Requires Microsoft Edge WebView2.</p>
+      <details>
+        <summary>SHA-256</summary>
+        <code
+          >675a1289801af8a8e97c8ed1f965a4aef7d3eb5fa404302da2af12e2edda595b</code
+        >
+      </details>
+      <a
+        class="primary"
+        href="https://github.com/printroutz-prog/PringleZ/releases/download/ferrum-v0.3.3/Ferrum-Files-0.3.3.exe"
+        download
+        ><svg><use href="#download" /></svg>Download Ferrum Files</a
+      >
+    </dialog>
+    <dialog id="shift" aria-labelledby="shift-title">
+      <form method="dialog"><button aria-label="Close details">×</button></form>
+      <h2 id="shift-title">ModShift</h2>
+      <p>v0.1.1 · Windows x64</p>
+      <ul>
+        <li>Open a local Euro Truck Simulator 2 save with the game closed.</li>
+        <li>Change the balance, set XP and adjust individual driver skills.</li>
+        <li>Use Backups to return to an earlier save.</li>
+      </ul>
+      <p>
+        Extract the whole ZIP and open <b>ModShift.exe</b>. Make a separate copy
+        of your profile before editing.
+      </p>
+      <details>
+        <summary>SHA-256</summary>
+        <code
+          >b83f23073b7992fca4d81bf9f9f223079da1764705b4a022192070499c7d958b</code
+        >
+      </details>
+      <a
+        class="primary"
+        href="https://github.com/printroutz-prog/PringleZ/releases/download/modshift-v0.1.1/ModShift-0.1.1-Windows.zip"
+        download
+        ><svg><use href="#download" /></svg>Download ModShift</a
+      >
+    </dialog>
+  </body>
+</html>
