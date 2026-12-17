@@ -6,7 +6,7 @@
     <title>PringleZ · Windows apps</title>
     <meta
       name="description"
-      content="Download Ferrum Files, a lightweight Windows file manager with a code editor, and ModShift, a save editor for Euro Truck Simulator 2."
+      content="Download Better Task Manager, Better Clipboard Manager, Ferrum Files and ModShift for Windows."
     />
     <meta name="theme-color" content="#080911" />
     <link rel="icon" href="assets/pz.svg" type="image/svg+xml" />
@@ -46,13 +46,6 @@
           d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"
         />
       </symbol>
-      <symbol viewBox="0 0 24 24" id="git">
-        <path
-          stroke="none"
-          fill="currentColor"
-          d="M12 1.2a11 11 0 0 0-3.48 21.44c.55.1.75-.24.75-.53v-2.03c-3.07.67-3.71-1.3-3.71-1.3-.5-1.28-1.23-1.62-1.23-1.62-1-.68.08-.67.08-.67 1.11.08 1.7 1.14 1.7 1.14.98 1.68 2.57 1.2 3.2.91.1-.71.38-1.2.7-1.48-2.45-.28-5.02-1.22-5.02-5.46 0-1.2.43-2.2 1.13-2.97-.11-.28-.48-1.41.11-2.94 0 0 .93-.3 3.04 1.13a10.6 10.6 0 0 1 5.53 0c2.1-1.43 3.02-1.13 3.02-1.13.6 1.53.23 2.66.12 2.94.7.77 1.13 1.76 1.13 2.97 0 4.25-2.58 5.18-5.04 5.46.4.35.75 1.03.75 2.08v2.97c0 .3.2.64.76.53A11 11 0 0 0 12 1.2Z"
-        />
-      </symbol>
     </svg>
     <header>
       <nav class="wrap" aria-label="Main">
@@ -62,13 +55,6 @@
         <a href="#apps">Apps</a>
         <a href="#soon">Coming soon</a>
         <a href="#faq">FAQ</a>
-        <a
-          class="github"
-          aria-label="PringleZ on GitHub"
-          href="https://github.com/printroutz-prog/PringleZ"
-          ><svg><use href="#git" /></svg><span>GitHub</span
-          ><svg><use href="#away" /></svg
-        ></a>
       </nav>
     </header>
     <main>
@@ -82,6 +68,74 @@
         </div>
       </div>
       <div class="wrap collection" id="apps">
+        <section class="utility" id="task" aria-labelledby="task-name">
+          <a
+            class="scene"
+            aria-label="Download Better Task Manager for Windows"
+            href="https://github.com/printroutz-prog/PringleZ/releases/download/task-v0.1.0/Better-Task-Manager-0.1.0.exe"
+            download
+            ><img src="assets/task.png" width="128" height="128" alt=""
+          /></a>
+          <div class="info">
+            <div class="heading">
+              <h2 id="task-name">Better Task Manager</h2>
+              <span>v0.1.0</span><small>Pre-release</small>
+            </div>
+            <p>
+              Track CPU, memory and I/O in real time. Pause the list to find a
+              busy process and inspect its details.
+            </p>
+            <div class="actions">
+              <a
+                class="primary"
+                href="https://github.com/printroutz-prog/PringleZ/releases/download/task-v0.1.0/Better-Task-Manager-0.1.0.exe"
+                download
+                aria-label="Download Better Task Manager, EXE, 1.08 MB"
+                ><svg><use href="#download" /></svg>Download</a
+              >
+              <button data-dialog="task-info" aria-haspopup="dialog">
+                View details<svg><use href="#arrow" /></svg>
+              </button>
+            </div>
+            <div class="meta">
+              <svg><use href="#win" /></svg>Windows x64<i></i>EXE<i></i>1.08 MB
+            </div>
+          </div>
+        </section>
+        <section class="utility" id="clip" aria-labelledby="clip-name">
+          <a
+            class="scene"
+            aria-label="Download Better Clipboard Manager for Windows"
+            href="https://github.com/printroutz-prog/PringleZ/releases/download/clipboard-v0.1.0/Better-Clipboard-Manager-0.1.0.exe"
+            download
+            ><img src="assets/clip.png" width="128" height="128" alt=""
+          /></a>
+          <div class="info">
+            <div class="heading">
+              <h2 id="clip-name">Better Clipboard Manager</h2>
+              <span>v0.1.0</span><small>Pre-release</small>
+            </div>
+            <p>
+              Search copied text, pin reusable snippets and copy a list one line
+              at a time without switching back to the original.
+            </p>
+            <div class="actions">
+              <a
+                class="primary"
+                href="https://github.com/printroutz-prog/PringleZ/releases/download/clipboard-v0.1.0/Better-Clipboard-Manager-0.1.0.exe"
+                download
+                aria-label="Download Better Clipboard Manager, EXE, 1.09 MB"
+                ><svg><use href="#download" /></svg>Download</a
+              >
+              <button data-dialog="clip-info" aria-haspopup="dialog">
+                View details<svg><use href="#arrow" /></svg>
+              </button>
+            </div>
+            <div class="meta">
+              <svg><use href="#win" /></svg>Windows x64<i></i>EXE<i></i>1.09 MB
+            </div>
+          </div>
+        </section>
         <section id="ferrum" aria-labelledby="ft">
           <a
             class="scene"
@@ -156,38 +210,10 @@
       <section class="wrap soon" id="soon" aria-labelledby="soon-title">
         <h2 id="soon-title">Coming soon</h2>
         <p>
-          Three Windows app concepts. Downloads will appear here when each one
-          is ready.
+          Two Windows app concepts. Downloads will appear here when each one is
+          ready.
         </p>
         <div class="ideas">
-          <article>
-            <svg viewBox="0 0 200 114" aria-hidden="true">
-              <g transform="rotate(-11 100 60)" opacity=".43">
-                <rect x="42" y="19" width="96" height="68" rx="9" />
-                <path d="M52 34h33m-33 10h56m-56 10h34" />
-              </g>
-              <rect x="56" y="23" width="98" height="70" rx="9" />
-              <path d="M69 39h35m-35 10h66m-66 10h47" />
-              <rect
-                x="69"
-                y="70"
-                width="24"
-                height="9"
-                rx="4.5"
-                class="solid"
-              />
-              <path d="M100 74h18" />
-              <g transform="rotate(37 144 34)">
-                <circle cx="144" cy="34" r="19" />
-                <path d="M138 26h12m-10 0-1 9-2 2h14l-2-2-1-9m-4 11v6" />
-              </g>
-            </svg>
-            <h3>ClipNest</h3>
-            <p>
-              Search your clipboard history, pin snippets you reuse and paste a
-              whole list one item at a time.
-            </p>
-          </article>
           <article>
             <svg viewBox="0 0 200 114" aria-hidden="true">
               <rect
@@ -242,10 +268,30 @@
           <details>
             <summary>How do I run each app?</summary>
             <p>
-              Open the Ferrum Files EXE directly. It uses Microsoft Edge
-              WebView2. For ModShift, right-click the downloaded ZIP, select
+              Run the EXE directly for Better Task Manager, Better Clipboard
+              Manager or Ferrum Files. All three use Microsoft Edge WebView2.
+              For ModShift, right-click the downloaded ZIP, select
               <b>Extract All</b> and open <b>ModShift.exe</b> in the extracted
               folder. Keep its supporting files together.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Does Better Clipboard Manager save everything I copy?
+            </summary>
+            <p>
+              Text history starts off. If you enable it, recent text stays in
+              memory until you clear it or quit. Only snippets you pin are saved
+              locally using Windows account encryption. Pause before copying
+              sensitive text.
+            </p>
+          </details>
+          <details>
+            <summary>Can I end any process?</summary>
+            <p>
+              Better Task Manager limits End task to eligible windowed apps in
+              your Windows session. Try closing an app normally first to avoid
+              losing unsaved changes.
             </p>
           </details>
           <details>
@@ -270,10 +316,7 @@
               Open PowerShell in your Downloads folder. Type
               <code>Get-FileHash</code> followed by a space and the downloaded
               filename. Compare the SHA-256 result with the value in the app’s
-              details or its
-              <a href="https://github.com/printroutz-prog/PringleZ/releases"
-                >GitHub release</a
-              >.
+              details.
             </p>
           </details>
         </div>
@@ -283,10 +326,81 @@
       <a class="brand" href="#top"
         ><img src="assets/pz.svg" width="34" alt="" />PringleZ</a
       >
-      <a href="https://github.com/printroutz-prog/PringleZ/issues"
-        >Report an issue <svg><use href="#away" /></svg
-      ></a>
+      <a href="#top">Back to top ↑</a>
     </footer>
+    <dialog id="task-info" aria-labelledby="task-title">
+      <form method="dialog"><button aria-label="Close details">×</button></form>
+      <h2 id="task-title">Better Task Manager</h2>
+      <p>v0.1.0 · Pre-release · Windows x64</p>
+      <img
+        class="demo"
+        src="assets/task-screen.png"
+        loading="lazy"
+        width="1120"
+        height="720"
+        alt="Better Task Manager interface with sample data"
+      />
+      <ul>
+        <li>Search by process name, path or PID and sort by resource usage.</li>
+        <li>
+          Switch between all processes, windowed apps and background processes.
+        </li>
+        <li>
+          End an eligible windowed app after confirmation. Unsaved work may be
+          lost.
+        </li>
+      </ul>
+      <p>Run the EXE directly. Requires Microsoft Edge WebView2.</p>
+      <details>
+        <summary>SHA-256</summary>
+        <code
+          >f50d018f0ac673b9126527961539503b9b0d130106dd688b861be4d56e08bb80</code
+        >
+      </details>
+      <a
+        class="primary"
+        href="https://github.com/printroutz-prog/PringleZ/releases/download/task-v0.1.0/Better-Task-Manager-0.1.0.exe"
+        download
+        ><svg><use href="#download" /></svg>Download Better Task Manager</a
+      >
+    </dialog>
+    <dialog id="clip-info" aria-labelledby="clip-title">
+      <form method="dialog"><button aria-label="Close details">×</button></form>
+      <h2 id="clip-title">Better Clipboard Manager</h2>
+      <p>v0.1.0 · Pre-release · Windows x64</p>
+      <img
+        class="demo"
+        src="assets/clip-screen.png"
+        loading="lazy"
+        width="1120"
+        height="720"
+        alt="Better Clipboard Manager interface with sample data"
+      />
+      <ul>
+        <li>
+          Start history to keep up to 100 recent text clips in memory. Pause
+          before copying passwords.
+        </li>
+        <li>Pin up to 50 snippets with local Windows account encryption.</li>
+        <li>
+          Edit text, remove duplicate lines and use the optional Ctrl + Alt + V
+          shortcut to bring the app forward.
+        </li>
+      </ul>
+      <p>Run the EXE directly. Requires Microsoft Edge WebView2.</p>
+      <details>
+        <summary>SHA-256</summary>
+        <code
+          >1383ed94b968ab94fde8ccee715d6e6ca11a7cb33a38f6a6820df8dbe71821f6</code
+        >
+      </details>
+      <a
+        class="primary"
+        href="https://github.com/printroutz-prog/PringleZ/releases/download/clipboard-v0.1.0/Better-Clipboard-Manager-0.1.0.exe"
+        download
+        ><svg><use href="#download" /></svg>Download Better Clipboard Manager</a
+      >
+    </dialog>
     <dialog id="files" aria-labelledby="files-title">
       <form method="dialog"><button aria-label="Close details">×</button></form>
       <h2 id="files-title">Ferrum Files</h2>

@@ -86,7 +86,6 @@ header {
 nav,
 footer,
 .brand,
-.github,
 .label,
 .actions,
 .heading,
@@ -117,21 +116,11 @@ summary:hover,
 .faq a {
   color: var(--purple);
 }
-.github {
-  border: 1px solid #ffffff26;
-  border-radius: 11px;
-  gap: 9px;
-  color: #ededfc;
-  padding: 9px 15px;
-  background: #ffffff06;
-  font-size: 14px;
-}
-.github:hover,
+
 .actions button:hover,
 form button:hover {
   background: #ffffff0e;
 }
-.github svg:last-of-type,
 footer svg {
   width: 15px;
   height: 15px;
@@ -556,19 +545,7 @@ dialog code {
     font-size: 14px;
     height: 65px;
   }
-  .github {
-    padding: 6px;
-    border: 0;
-    background: none;
-  }
-  .github span,
-  .github svg:last-of-type {
-    display: none;
-  }
-  .github svg {
-    width: 22px;
-    height: 22px;
-  }
+
   .hero {
     text-align: center;
   }
@@ -729,7 +706,7 @@ dialog code {
 }
 .ideas {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 .ideas article {
@@ -747,11 +724,11 @@ dialog code {
     ),
     #10111c;
 }
-.ideas article:nth-child(2) {
+.ideas article:nth-child(1) {
   --tone: 255, 102, 167;
   --ink: #ff9fcd;
 }
-.ideas article:nth-child(3) {
+.ideas article:nth-child(2) {
   --tone: 70, 147, 255;
   --ink: #8cbdff;
 }
@@ -823,9 +800,6 @@ dialog code {
   nav .brand {
     font-size: 19px;
   }
-  nav .github {
-    padding: 0;
-  }
 }
 @media (max-width: 389px) {
   nav {
@@ -834,5 +808,57 @@ dialog code {
   nav .brand {
     font-size: 0;
     gap: 0;
+  }
+}
+#task,
+#task-info {
+  --accent: #98d8ff;
+  --rgb: 65, 157, 255;
+  --art: url(assets/blue.webp);
+  --end: #65acff;
+}
+#clip,
+#clip-info {
+  --accent: #d1b7ff;
+  --rgb: 156, 110, 255;
+  --art: url(assets/violet.webp);
+  --end: #aa8eff;
+}
+.utility .scene img {
+  filter: drop-shadow(0 8px 16px #0007)
+    drop-shadow(0 0 22px rgba(var(--rgb), 0.45));
+}
+.utility .heading h2 {
+  width: 100%;
+  font-size: clamp(25px, 2.25vw, 34px);
+}
+.utility .heading {
+  row-gap: 9px;
+}
+.demo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+}
+dialog h2 {
+  padding-right: 34px;
+}
+@media (max-width: 400px) {
+  .utility .heading h2 {
+    font-size: clamp(20px, 6vw, 24px);
+  }
+}
+@media (min-width: 350px) and (max-width: 389px) {
+  nav .brand {
+    font-size: 18px;
+    gap: 5px;
+  }
+}
+@media (max-width: 600px) {
+  .utility .scene img {
+    width: 115px;
+    height: 115px;
   }
 }
