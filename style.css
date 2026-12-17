@@ -919,3 +919,4 @@ dialog h2 {
     font-size: 11px;
   }
 }
+#ferrum-source {margin-top:8px;color:var(--accent)} #ferrum-source a:hover {text-decoration:underline}
