@@ -191,8 +191,10 @@ li {
 }
 .hero p {
   max-width: min(470px, 43vw);
-  font-size: clamp(16px, 1.4vw, 19px);
-  line-height: 1.63;
+  font: 600 clamp(15px, 1.26vw, 18px)/1.65 Space, sans-serif;
+  color: #c8c6df;
+  letter-spacing: .068em;
+  text-wrap: balance;
 }
 .collection {
   display: grid;
