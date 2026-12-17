@@ -862,3 +862,60 @@ dialog h2 {
     height: 115px;
   }
 }
+.meta {
+  flex-wrap: wrap;
+}
+.meta .help {
+  margin-left: auto;
+  color: var(--accent);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#verify {
+  --accent: #d1b7ff;
+  --end: #aa8eff;
+}
+#verify h3 {
+  margin: 21px 0 0;
+  font-size: 17px;
+}
+#verify a,
+#release-name {
+  color: var(--purple);
+  font-size: 14px;
+}
+#verify .primary {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+#verify:has(input:focus-visible) label {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+#check-file {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+}
+#result {
+  display: block;
+  margin-top: 14px;
+  color: #ffb297;
+  font-size: 15px;
+}
+#result.match {
+  color: #79eccc;
+}
+@media (max-width: 410px) {
+  .meta {
+    gap: 6px;
+    font-size: 11px;
+  }
+  .meta .help {
+    font-size: 11px;
+  }
+}

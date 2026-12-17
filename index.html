@@ -99,6 +99,7 @@
             </div>
             <div class="meta">
               <svg><use href="#win" /></svg>Windows x64<i></i>EXE<i></i>1.08 MB
+              <button class="help" aria-haspopup="dialog">Download help</button>
             </div>
           </div>
         </section>
@@ -133,6 +134,7 @@
             </div>
             <div class="meta">
               <svg><use href="#win" /></svg>Windows x64<i></i>EXE<i></i>1.09 MB
+              <button class="help" aria-haspopup="dialog">Download help</button>
             </div>
           </div>
         </section>
@@ -168,6 +170,7 @@
             </div>
             <div class="meta">
               <svg><use href="#win" /></svg>Windows x64<i></i>EXE<i></i>2.35 MB
+              <button class="help" aria-haspopup="dialog">Download help</button>
             </div>
           </div>
         </section>
@@ -266,11 +269,35 @@
         <h2>Frequently asked questions</h2>
         <div>
           <details>
+            <summary>
+              Why does Edge say the file isn’t commonly downloaded?
+            </summary>
+            <p>
+              Ferrum Files and both Better utilities are unsigned pre-releases.
+              Microsoft Defender SmartScreen may warn about downloads with
+              limited reputation. Keep protection enabled. If a download is
+              blocked or flagged as harmful, stop. On a managed PC, ask your
+              administrator.
+              <a
+                href="https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation"
+                >Read Microsoft’s guidance</a
+              >.
+            </p>
+          </details>
+          <details>
             <summary>How do I run each app?</summary>
             <p>
               Run the EXE directly for Better Task Manager, Better Clipboard
-              Manager or Ferrum Files. All three use Microsoft Edge WebView2.
-              For ModShift, right-click the downloaded ZIP, select
+              Manager or Ferrum Files. These x64 apps require
+              <a
+                href="https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section"
+                >Microsoft Edge WebView2</a
+              >
+              and the
+              <a
+                href="https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist"
+                >Microsoft Visual C++ x64 runtime</a
+              >. For ModShift, right-click the downloaded ZIP, select
               <b>Extract All</b> and open <b>ModShift.exe</b> in the extracted
               folder. Keep its supporting files together.
             </p>
@@ -313,7 +340,9 @@
           <details>
             <summary>How can I verify a download?</summary>
             <p>
-              Open PowerShell in your Downloads folder. Type
+              For an EXE, select <b>Download help</b> on its card to compare the
+              file on your device with the published release. You can also check
+              any file manually. Open PowerShell in your Downloads folder. Type
               <code>Get-FileHash</code> followed by a space and the downloaded
               filename. Compare the SHA-256 result with the value in the app’s
               details.
@@ -400,6 +429,37 @@
         download
         ><svg><use href="#download" /></svg>Download Better Clipboard Manager</a
       >
+    </dialog>
+    <dialog id="verify" aria-labelledby="verify-title">
+      <form method="dialog">
+        <button aria-label="Close download help">×</button>
+      </form>
+      <h2 id="verify-title">Download help</h2>
+      <p id="release-name"></p>
+      <h3>Seeing “isn’t commonly downloaded”?</h3>
+      <p>
+        This pre-release is unsigned. Edge may warn when a file has limited
+        download history. Keep SmartScreen enabled. If the browser blocks the
+        file or reports a threat, stop. On a managed device, ask your
+        administrator.
+      </p>
+      <a
+        href="https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation"
+        >How Microsoft checks downloads ↗</a
+      >
+      <h3>Already have the file?</h3>
+      <p>
+        Compare its SHA-256 with this release. The check runs on your device
+        without uploading or opening the app. A match confirms the file is
+        identical. It can’t establish that the app is safe.
+      </p>
+      <label for="check-file" class="primary">Choose a downloaded EXE</label>
+      <input id="check-file" type="file" accept=".exe" />
+      <output id="result" aria-live="polite"></output>
+      <details>
+        <summary>Expected SHA-256</summary>
+        <code id="expected"></code>
+      </details>
     </dialog>
     <dialog id="files" aria-labelledby="files-title">
       <form method="dialog"><button aria-label="Close details">×</button></form>
