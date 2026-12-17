@@ -191,9 +191,11 @@ li {
 }
 .hero p {
   max-width: min(470px, 43vw);
-  font: 600 clamp(15px, 1.26vw, 18px)/1.65 Space, sans-serif;
+  font:
+    600 clamp(15px, 1.26vw, 18px)/1.65 Space,
+    sans-serif;
   color: #c8c6df;
-  letter-spacing: .068em;
+  letter-spacing: 0.068em;
   text-wrap: balance;
 }
 .collection {
@@ -714,5 +716,123 @@ dialog code {
   }
   .meta {
     margin-top: 14px;
+  }
+}
+.soon {
+  padding-top: 68px;
+}
+.soon h2 {
+  font-size: clamp(30px, 3vw, 42px);
+}
+.soon > p {
+  margin: 12px 0 27px;
+}
+.ideas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.ideas article {
+  --tone: 177, 139, 255;
+  --ink: #ceb3ff;
+  overflow: hidden;
+  border-radius: 19px;
+  border: 1px solid #ffffff19;
+  padding: 0 24px 25px;
+  background:
+    radial-gradient(
+      ellipse 77% 67% at 50% 0%,
+      rgba(var(--tone), 0.18),
+      transparent
+    ),
+    #10111c;
+}
+.ideas article:nth-child(2) {
+  --tone: 255, 102, 167;
+  --ink: #ff9fcd;
+}
+.ideas article:nth-child(3) {
+  --tone: 70, 147, 255;
+  --ink: #8cbdff;
+}
+.ideas svg {
+  display: block;
+  margin: 0 auto;
+  width: 100%;
+  height: 146px;
+  padding: 10px 0;
+  color: var(--ink);
+  stroke-width: 1.8;
+  fill: #141322;
+  filter: drop-shadow(0 0 14px rgba(var(--tone), 0.18));
+}
+.ideas .solid {
+  fill: currentColor;
+  stroke: none;
+}
+.ideas .tint {
+  fill: rgba(var(--tone), 0.35);
+}
+.ideas h3 {
+  font: 700 25px/1.2 Space;
+  letter-spacing: -0.04em;
+  margin: 0 0 10px;
+}
+.ideas p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+@media (max-width: 950px) {
+  .ideas {
+    gap: 12px;
+  }
+  .ideas article {
+    padding: 0 16px 20px;
+  }
+  .ideas p {
+    font-size: 14px;
+  }
+  .ideas svg {
+    height: 119px;
+  }
+}
+@media (max-width: 740px) {
+  .ideas {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .ideas article {
+    padding: 0 22px 23px;
+  }
+  .soon {
+    padding-top: 48px;
+  }
+  .soon > p {
+    font-size: 14px;
+    margin: 10px 0 22px;
+  }
+  .ideas svg {
+    height: 132px;
+  }
+}
+@media (max-width: 470px) {
+  nav {
+    gap: 14px;
+    font-size: 13px;
+  }
+  nav .brand {
+    font-size: 19px;
+  }
+  nav .github {
+    padding: 0;
+  }
+}
+@media (max-width: 389px) {
+  nav {
+    gap: 12px;
+  }
+  nav .brand {
+    font-size: 0;
+    gap: 0;
   }
 }
