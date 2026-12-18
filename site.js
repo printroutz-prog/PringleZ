@@ -1,44 +1,51 @@
-for (const button of document.querySelectorAll("[data-dialog]")) {
-  const dialog = document.getElementById(button.dataset.dialog);
-  button.addEventListener("click", () => {
+for (const opener of document.querySelectorAll("[data-dialog]")) {
+  const dialog = document.getElementById(opener.dataset.dialog);
+  opener.addEventListener("click", () => {
     dialog.showModal();
     dialog.scrollTop = 0;
   });
+}
+
+for (const dialog of document.querySelectorAll("dialog")) {
   dialog.addEventListener("close", () =>
     dialog.querySelector("video")?.pause(),
   );
   dialog.addEventListener("click", (event) => {
     if (event.target !== dialog) return;
-    const box = dialog.getBoundingClientRect();
+    const rect = dialog.getBoundingClientRect();
     if (
-      event.clientX < box.left ||
-      event.clientX > box.right ||
-      event.clientY < box.top ||
-      event.clientY > box.bottom
+      event.clientX < rect.left ||
+      event.clientX > rect.right ||
+      event.clientY < rect.top ||
+      event.clientY > rect.bottom
     )
       dialog.close();
   });
 }
+
 const verify = document.getElementById("verify");
 const filePicker = document.getElementById("check-file");
 const report = document.getElementById("result");
 const expected = document.getElementById("expected");
+const selector = document.getElementById("release-name");
 let generation = 0;
+function selectRelease() {
+  generation++;
+  expected.textContent = document
+    .getElementById(selector.value)
+    .querySelector("code")
+    .textContent.trim();
+  report.textContent = "";
+  filePicker.value = "";
+  verify.querySelector("details").open = false;
+}
+selector.addEventListener("change", selectRelease);
 for (const trigger of document.querySelectorAll(".help")) {
-  const section = trigger.closest("section");
-  const detail = document.getElementById(
-    section.querySelector("[data-dialog]").dataset.dialog,
-  );
   trigger.addEventListener("click", () => {
-    generation++;
-    document.getElementById("release-name").textContent =
-      section.querySelector("h2").textContent +
-      " · " +
-      section.querySelector(".heading span").textContent;
-    expected.textContent = detail.querySelector("code").textContent.trim();
-    report.textContent = "";
-    filePicker.value = "";
-    verify.querySelector("details").open = false;
+    const parent = trigger.closest("dialog");
+    parent?.querySelector("video")?.pause();
+    selector.value = parent?.id || "files";
+    selectRelease();
     verify.showModal();
     verify.scrollTop = 0;
   });
@@ -47,6 +54,7 @@ verify.addEventListener("close", () => {
   generation++;
   filePicker.value = "";
 });
+
 filePicker.addEventListener("change", async () => {
   const file = filePicker.files[0];
   if (!file) return;

@@ -17,8 +17,8 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="style.css" />
-    <script defer src="site.js"></script>
+    <link rel="stylesheet" href="style.css?v=042" />
+    <script defer src="site.js?v=042"></script>
   </head>
   <body id="top">
     <svg
@@ -50,177 +50,212 @@
     <header>
       <nav class="wrap" aria-label="Main">
         <a class="brand" href="#top"
-          ><img src="assets/pz.svg" alt="" width="42" height="30" />PringleZ</a
-        >
-        <a href="#apps">Apps</a>
-        <a href="#soon">Coming soon</a>
-        <a href="#faq">FAQ</a>
+          ><img src="assets/pz.svg" width="36" height="26" alt="" />PringleZ</a
+        ><a href="#apps">Apps</a><a href="#soon">Coming soon</a
+        ><a href="#faq">FAQ</a
+        ><a class="github" href="https://github.com/printroutz-prog/PringleZ"
+          >GitHub<svg aria-hidden="true"><use href="#away"></use></svg
+        ></a>
       </nav>
     </header>
     <main>
       <div class="hero">
         <div class="wrap">
-          <div class="label">
-            <svg><use href="#win" /></svg>Windows apps
+          <div class="platform">
+            <svg aria-hidden="true"><use href="#win"></use></svg>Windows x64
           </div>
           <h1>Apps by <em>PringleZ</em></h1>
-          <p>PRINGLEZ IS SLOWLY UPGRADING WINDOWS TOOLS SMARTLY</p>
+          <p>
+            Tools for files, system activity, clipboard history and game saves.
+          </p>
         </div>
       </div>
-      <div class="wrap collection" id="apps">
-        <section class="utility" id="task" aria-labelledby="task-name">
-          <a
-            class="scene"
-            aria-label="Download Better Task Manager for Windows"
-            href="https://github.com/printroutz-prog/PringleZ/releases/download/task-v0.1.0/Better-Task-Manager-0.1.0.exe"
-            download
-            ><img src="assets/task.png" width="128" height="128" alt=""
-          /></a>
-          <div class="info">
-            <div class="heading">
-              <h2 id="task-name">Better Task Manager</h2>
-              <span>v0.1.0</span><small>Pre-release</small>
+      <div class="wrap" id="apps">
+        <div class="collection">
+          <section class="app" id="ferrum" aria-labelledby="ferrum-name">
+            <a
+              class="app-icon"
+              download
+              href="https://github.com/printroutz-prog/Ferrum-Files/releases/download/v0.4.2/Ferrum-Files-0.4.2.exe"
+              aria-label="Download Ferrum Files"
+              ><img
+                class="mark"
+                alt=""
+                width="58"
+                height="58"
+                src="assets/ferrum.png"
+            /></a>
+            <div class="about">
+              <div class="heading">
+                <h2 id="ferrum-name">Ferrum Files</h2>
+                <span
+                  ><a
+                    class="build-link"
+                    href="https://github.com/printroutz-prog/Ferrum-Files/releases/tag/v0.4.2"
+                    aria-label="What’s new in Ferrum Files version 0.4.2"
+                    title="What’s new in Ferrum Files v0.4.2"
+                    >v0.4.2</a
+                  ></span
+                ><small>Pre-release</small>
+              </div>
+              <p>
+                Manage files side by side, browse ZIPs and edit code in tabs.
+              </p>
             </div>
-            <p>
-              Track CPU, memory and I/O in real time. Pause the list to find a
-              busy process and inspect its details.
-            </p>
             <div class="actions">
+              <button
+                data-dialog="files"
+                aria-haspopup="dialog"
+                aria-label="Details for Ferrum Files"
+              >
+                Details<svg aria-hidden="true"><use href="#arrow"></use></svg>
+              </button>
+              <div class="file-meta">EXE · 2.72 MB</div>
+              <a
+                class="primary"
+                href="https://github.com/printroutz-prog/Ferrum-Files/releases/download/v0.4.2/Ferrum-Files-0.4.2.exe"
+                download
+                aria-label="Download Ferrum Files, EXE, 2.72 MB"
+                ><svg aria-hidden="true"><use href="#download"></use></svg
+                >Download</a
+              >
+            </div>
+          </section>
+          <section class="app" id="task" aria-labelledby="task-name">
+            <a
+              class="app-icon"
+              download
+              href="https://github.com/printroutz-prog/PringleZ/releases/download/task-v0.1.0/Better-Task-Manager-0.1.0.exe"
+              aria-label="Download Better Task Manager"
+              ><img
+                class="mark"
+                alt=""
+                width="58"
+                height="58"
+                src="assets/task.png"
+            /></a>
+            <div class="about">
+              <div class="heading">
+                <h2 id="task-name">Better Task Manager</h2>
+                <span>v0.1.0</span><small>Pre-release</small>
+              </div>
+              <p>
+                Find busy processes and track CPU, memory and disk activity.
+              </p>
+            </div>
+            <div class="actions">
+              <button
+                data-dialog="task-info"
+                aria-haspopup="dialog"
+                aria-label="Details for Better Task Manager"
+              >
+                Details<svg aria-hidden="true"><use href="#arrow"></use></svg>
+              </button>
+              <div class="file-meta">EXE · 1.08 MB</div>
               <a
                 class="primary"
                 href="https://github.com/printroutz-prog/PringleZ/releases/download/task-v0.1.0/Better-Task-Manager-0.1.0.exe"
                 download
                 aria-label="Download Better Task Manager, EXE, 1.08 MB"
-                ><svg><use href="#download" /></svg>Download</a
+                ><svg aria-hidden="true"><use href="#download"></use></svg
+                >Download</a
               >
-              <button data-dialog="task-info" aria-haspopup="dialog">
-                View details<svg><use href="#arrow" /></svg>
-              </button>
             </div>
-            <div class="meta">
-              <svg><use href="#win" /></svg>Windows x64<i></i>EXE<i></i>1.08 MB
-              <button class="help" aria-haspopup="dialog">Download help</button>
+          </section>
+          <section class="app" id="clip" aria-labelledby="clip-name">
+            <a
+              class="app-icon"
+              download
+              href="https://github.com/printroutz-prog/PringleZ/releases/download/clipboard-v0.1.0/Better-Clipboard-Manager-0.1.0.exe"
+              aria-label="Download Better Clipboard Manager"
+              ><img
+                class="mark"
+                alt=""
+                width="58"
+                height="58"
+                src="assets/clip.png"
+            /></a>
+            <div class="about">
+              <div class="heading">
+                <h2 id="clip-name">Better Clipboard Manager</h2>
+                <span>v0.1.0</span><small>Pre-release</small>
+              </div>
+              <p>
+                Search copied text, pin snippets and paste a list one line at a
+                time.
+              </p>
             </div>
-          </div>
-        </section>
-        <section class="utility" id="clip" aria-labelledby="clip-name">
-          <a
-            class="scene"
-            aria-label="Download Better Clipboard Manager for Windows"
-            href="https://github.com/printroutz-prog/PringleZ/releases/download/clipboard-v0.1.0/Better-Clipboard-Manager-0.1.0.exe"
-            download
-            ><img src="assets/clip.png" width="128" height="128" alt=""
-          /></a>
-          <div class="info">
-            <div class="heading">
-              <h2 id="clip-name">Better Clipboard Manager</h2>
-              <span>v0.1.0</span><small>Pre-release</small>
-            </div>
-            <p>
-              Search copied text, pin reusable snippets and copy a list one line
-              at a time without switching back to the original.
-            </p>
             <div class="actions">
+              <button
+                data-dialog="clip-info"
+                aria-haspopup="dialog"
+                aria-label="Details for Better Clipboard Manager"
+              >
+                Details<svg aria-hidden="true"><use href="#arrow"></use></svg>
+              </button>
+              <div class="file-meta">EXE · 1.09 MB</div>
               <a
                 class="primary"
                 href="https://github.com/printroutz-prog/PringleZ/releases/download/clipboard-v0.1.0/Better-Clipboard-Manager-0.1.0.exe"
                 download
                 aria-label="Download Better Clipboard Manager, EXE, 1.09 MB"
-                ><svg><use href="#download" /></svg>Download</a
+                ><svg aria-hidden="true"><use href="#download"></use></svg
+                >Download</a
               >
-              <button data-dialog="clip-info" aria-haspopup="dialog">
-                View details<svg><use href="#arrow" /></svg>
-              </button>
             </div>
-            <div class="meta">
-              <svg><use href="#win" /></svg>Windows x64<i></i>EXE<i></i>1.09 MB
-              <button class="help" aria-haspopup="dialog">Download help</button>
+          </section>
+          <section class="app" id="modshift" aria-labelledby="modshift-name">
+            <a
+              class="app-icon"
+              download
+              href="https://github.com/printroutz-prog/PringleZ/releases/download/modshift-v0.1.1/ModShift-0.1.1-Windows.zip"
+              aria-label="Download ModShift"
+              ><img
+                class="mark"
+                alt=""
+                width="58"
+                height="58"
+                src="assets/modshift.png"
+            /></a>
+            <div class="about">
+              <div class="heading">
+                <h2 id="modshift-name">ModShift</h2>
+                <span>v0.1.1</span>
+              </div>
+              <p>
+                Edit Euro Truck Simulator 2 saves and restore backups offline.
+              </p>
             </div>
-          </div>
-        </section>
-        <section id="ferrum" aria-labelledby="ft">
-          <a
-            class="scene"
-            aria-label="Download Ferrum Files for Windows"
-            href="https://github.com/printroutz-prog/PringleZ/releases/download/ferrum-v0.3.3/Ferrum-Files-0.3.3.exe"
-            download
-          >
-            <img src="assets/ferrum.png" width="106" height="106" alt="" />
-          </a>
-          <div class="info">
-            <div class="heading">
-              <h2 id="ft">Ferrum Files</h2>
-              <span>v0.3.3</span><small>Pre-release</small>
-            </div>
-            <p>
-              Manage files in two panes, search across drives and edit code
-              without leaving the window.
-            </p>
             <div class="actions">
-              <a
-                class="primary"
-                href="https://github.com/printroutz-prog/PringleZ/releases/download/ferrum-v0.3.3/Ferrum-Files-0.3.3.exe"
-                download
-                aria-label="Download Ferrum Files, EXE, 2.35 MB"
-                ><svg><use href="#download" /></svg>Download</a
+              <button
+                data-dialog="shift"
+                aria-haspopup="dialog"
+                aria-label="Details for ModShift"
               >
-              <button data-dialog="files" aria-haspopup="dialog">
-                View details<svg><use href="#arrow" /></svg>
+                Details<svg aria-hidden="true"><use href="#arrow"></use></svg>
               </button>
-            </div>
-            <div class="meta">
-              <svg><use href="#win" /></svg>Windows x64<i></i>EXE<i></i>2.35 MB
-              <button class="help" aria-haspopup="dialog">Download help</button>
-            </div>
-            <div class="meta" id="ferrum-source">
-              <a href="https://github.com/printroutz-prog/Ferrum-Files/archive/refs/tags/v0.3.3.zip">Source code (GPLv3)</a>
-              <i></i>
-              <a href="https://github.com/printroutz-prog/Ferrum-Files/blob/main/SIGNING.md">Code signing policy</a>
-            </div>
-          </div>
-        </section>
-        <section id="modshift" aria-labelledby="mt">
-          <a
-            class="scene"
-            aria-label="Download ModShift for Windows"
-            href="https://github.com/printroutz-prog/PringleZ/releases/download/modshift-v0.1.1/ModShift-0.1.1-Windows.zip"
-            download
-          >
-            <img src="assets/modshift.png" width="100" height="100" alt="" />
-          </a>
-          <div class="info">
-            <div class="heading">
-              <h2 id="mt">ModShift</h2>
-              <span>v0.1.1</span>
-            </div>
-            <p>
-              Edit Euro Truck Simulator 2 saves offline. Adjust money, XP and
-              driver skills, then restore backups if needed.
-            </p>
-            <div class="actions">
+              <div class="file-meta">ZIP · 164 MB</div>
               <a
                 class="primary"
                 href="https://github.com/printroutz-prog/PringleZ/releases/download/modshift-v0.1.1/ModShift-0.1.1-Windows.zip"
                 download
                 aria-label="Download ModShift, ZIP, 164 MB"
-                ><svg><use href="#download" /></svg>Download</a
+                ><svg aria-hidden="true"><use href="#download"></use></svg
+                >Download</a
               >
-              <button data-dialog="shift" aria-haspopup="dialog">
-                View details<svg><use href="#arrow" /></svg>
-              </button>
             </div>
-            <div class="meta">
-              <svg><use href="#win" /></svg>Windows x64<i></i>ZIP<i></i>164 MB
-            </div>
-          </div>
-        </section>
+          </section>
+        </div>
+        <div class="support">
+          <span>Downloads come directly from GitHub.</span
+          ><button class="help" aria-haspopup="dialog">
+            Download help<svg aria-hidden="true"><use href="#arrow"></use></svg>
+          </button>
+        </div>
       </div>
       <section class="wrap soon" id="soon" aria-labelledby="soon-title">
         <h2 id="soon-title">Coming soon</h2>
-        <p>
-          Two Windows app concepts. Downloads will appear here when each one is
-          ready.
-        </p>
+
         <div class="ideas">
           <article>
             <svg viewBox="0 0 200 114" aria-hidden="true">
@@ -240,10 +275,7 @@
               <path d="M77 94q17-10 37-12" stroke-width="3" />
             </svg>
             <h3>SnipGlow</h3>
-            <p>
-              Capture a region, mark up the screenshot and cover private details
-              before copying or sharing it.
-            </p>
+            <p>Mark up screenshots and hide private details before sharing.</p>
           </article>
           <article>
             <svg viewBox="0 0 200 114" aria-hidden="true">
@@ -264,8 +296,7 @@
             </svg>
             <h3>DeskOrbit</h3>
             <p>
-              Save window layouts across monitors and bring your apps back into
-              place after reconnecting a display.
+              Save window layouts and restore them when you reconnect a display.
             </p>
           </article>
         </div>
@@ -345,12 +376,12 @@
           <details>
             <summary>How can I verify a download?</summary>
             <p>
-              For an EXE, select <b>Download help</b> on its card to compare the
-              file on your device with the published release. You can also check
-              any file manually. Open PowerShell in your Downloads folder. Type
-              <code>Get-FileHash</code> followed by a space and the downloaded
-              filename. Compare the SHA-256 result with the value in the app’s
-              details.
+              For an EXE, select <b>Download help</b> below the app list, then
+              choose the app to check your file against the published release.
+              You can also check any file manually. Open PowerShell in your
+              Downloads folder. Type <code>Get-FileHash</code> followed by a
+              space and the downloaded filename. Compare the SHA-256 result with
+              the value in the app’s details.
             </p>
           </details>
         </div>
@@ -384,19 +415,24 @@
           lost.
         </li>
       </ul>
-      <p>Run the EXE directly. Requires Microsoft Edge WebView2.</p>
+      <p>
+        Unsigned pre-release. Run the EXE directly with Microsoft Edge WebView2.
+      </p>
       <details>
         <summary>SHA-256</summary>
         <code
           >f50d018f0ac673b9126527961539503b9b0d130106dd688b861be4d56e08bb80</code
         >
       </details>
-      <a
-        class="primary"
-        href="https://github.com/printroutz-prog/PringleZ/releases/download/task-v0.1.0/Better-Task-Manager-0.1.0.exe"
-        download
-        ><svg><use href="#download" /></svg>Download Better Task Manager</a
-      >
+      <div class="dialog-actions">
+        <a
+          class="primary"
+          href="https://github.com/printroutz-prog/PringleZ/releases/download/task-v0.1.0/Better-Task-Manager-0.1.0.exe"
+          aria-label="Download Better Task Manager"
+          download
+          ><svg aria-hidden="true"><use href="#download"></use></svg>Download</a
+        ><button class="help" aria-haspopup="dialog">Download help</button>
+      </div>
     </dialog>
     <dialog id="clip-info" aria-labelledby="clip-title">
       <form method="dialog"><button aria-label="Close details">×</button></form>
@@ -421,26 +457,36 @@
           shortcut to bring the app forward.
         </li>
       </ul>
-      <p>Run the EXE directly. Requires Microsoft Edge WebView2.</p>
+      <p>
+        Unsigned pre-release. Run the EXE directly with Microsoft Edge WebView2.
+      </p>
       <details>
         <summary>SHA-256</summary>
         <code
           >1383ed94b968ab94fde8ccee715d6e6ca11a7cb33a38f6a6820df8dbe71821f6</code
         >
       </details>
-      <a
-        class="primary"
-        href="https://github.com/printroutz-prog/PringleZ/releases/download/clipboard-v0.1.0/Better-Clipboard-Manager-0.1.0.exe"
-        download
-        ><svg><use href="#download" /></svg>Download Better Clipboard Manager</a
-      >
+      <div class="dialog-actions">
+        <a
+          class="primary"
+          href="https://github.com/printroutz-prog/PringleZ/releases/download/clipboard-v0.1.0/Better-Clipboard-Manager-0.1.0.exe"
+          aria-label="Download Better Clipboard Manager"
+          download
+          ><svg aria-hidden="true"><use href="#download"></use></svg>Download</a
+        ><button class="help" aria-haspopup="dialog">Download help</button>
+      </div>
     </dialog>
     <dialog id="verify" aria-labelledby="verify-title">
       <form method="dialog">
         <button aria-label="Close download help">×</button>
       </form>
       <h2 id="verify-title">Download help</h2>
-      <p id="release-name"></p>
+      <label for="release-name">Choose an app</label
+      ><select id="release-name">
+        <option value="files">Ferrum Files · v0.4.2</option>
+        <option value="task-info">Better Task Manager · v0.1.0</option>
+        <option value="clip-info">Better Clipboard Manager · v0.1.0</option>
+      </select>
       <h3>Seeing “isn’t commonly downloaded”?</h3>
       <p>
         This pre-release is unsigned. Edge may warn when a file has limited
@@ -469,8 +515,19 @@
     <dialog id="files" aria-labelledby="files-title">
       <form method="dialog"><button aria-label="Close details">×</button></form>
       <h2 id="files-title">Ferrum Files</h2>
-      <p>v0.3.3 · Pre-release · Windows x64</p>
-        <p>This release is unsigned. The project plans to use SignPath Foundation for future releases, subject to approval.</p>
+      <p>v0.4.2 · Pre-release · Windows x64</p>
+      <div class="sources">
+        <a
+          href="https://github.com/printroutz-prog/Ferrum-Files/releases/tag/v0.4.2"
+          >What’s new <svg aria-hidden="true"><use href="#away"></use></svg></a
+        ><a
+          href="https://github.com/printroutz-prog/Ferrum-Files/archive/refs/tags/v0.4.2.zip"
+          >Source code (GPLv3)</a
+        ><a
+          href="https://github.com/printroutz-prog/Ferrum-Files/blob/main/SIGNING.md"
+          >Code signing policy</a
+        >
+      </div>
       <video
         controls
         playsinline
@@ -478,28 +535,39 @@
         poster="assets/files.png"
         src="assets/ferrum.mp4"
         aria-label="Silent preview of Ferrum emerging from a black hole and collapsing into it"
-      ></video>
+      ></video
+      ><small class="caption">Launch and exit preview recorded in v0.3.3</small>
       <ul>
-        <li>Compare two folders side by side and sort them by size.</li>
+        <li>Compare folders in split panes and browse downloads by day.</li>
+        <li>
+          Undo file operations, track transfers and recover unsaved drafts.
+        </li>
         <li>
           Press Space for a preview or double-click text and code to edit in
           tabs.
         </li>
-        <li>Tag files, colour folders and preview bulk renames.</li>
+        <li>
+          Click the version number for the full release history, even offline.
+        </li>
       </ul>
-      <p>Run the EXE directly. Requires Microsoft Edge WebView2.</p>
+      <p>
+        Unsigned pre-release. Run the EXE directly with Microsoft Edge WebView2.
+      </p>
       <details>
         <summary>SHA-256</summary>
         <code
-          >675a1289801af8a8e97c8ed1f965a4aef7d3eb5fa404302da2af12e2edda595b</code
+          >6ee7d3e7ff793afc0940476ecea2f0cc91b2d72b87833fab67b606c621cbde0c</code
         >
       </details>
-      <a
-        class="primary"
-        href="https://github.com/printroutz-prog/PringleZ/releases/download/ferrum-v0.3.3/Ferrum-Files-0.3.3.exe"
-        download
-        ><svg><use href="#download" /></svg>Download Ferrum Files</a
-      >
+      <div class="dialog-actions">
+        <a
+          class="primary"
+          href="https://github.com/printroutz-prog/Ferrum-Files/releases/download/v0.4.2/Ferrum-Files-0.4.2.exe"
+          aria-label="Download Ferrum Files"
+          download
+          ><svg aria-hidden="true"><use href="#download"></use></svg>Download</a
+        ><button class="help" aria-haspopup="dialog">Download help</button>
+      </div>
     </dialog>
     <dialog id="shift" aria-labelledby="shift-title">
       <form method="dialog"><button aria-label="Close details">×</button></form>
@@ -520,12 +588,15 @@
           >b83f23073b7992fca4d81bf9f9f223079da1764705b4a022192070499c7d958b</code
         >
       </details>
-      <a
-        class="primary"
-        href="https://github.com/printroutz-prog/PringleZ/releases/download/modshift-v0.1.1/ModShift-0.1.1-Windows.zip"
-        download
-        ><svg><use href="#download" /></svg>Download ModShift</a
-      >
+      <div class="dialog-actions">
+        <a
+          class="primary"
+          href="https://github.com/printroutz-prog/PringleZ/releases/download/modshift-v0.1.1/ModShift-0.1.1-Windows.zip"
+          aria-label="Download ModShift"
+          download
+          ><svg aria-hidden="true"><use href="#download"></use></svg>Download</a
+        >
+      </div>
     </dialog>
   </body>
 </html>
